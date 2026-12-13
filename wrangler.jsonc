@@ -1,0 +1,16 @@
+{
+  "name": "til-zqureshi-in",
+  "compatibility_date": "2026-12-13",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [
+    { "pattern": "til.zqureshi.in", "custom_domain": true }
+  ],
+  "build": {
+    "command": "hugo --minify --cleanDestinationDir"
+  },
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "404-page"
+  }
+}

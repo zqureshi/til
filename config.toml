@@ -1,12 +1,15 @@
 baseURL = "https://til.zqureshi.in"
-languageCode = "en-us"
+defaultContentLanguage = "en-us"
 title = "Zeeshan Qureshi"
 theme = "kiss"
-paginate = 20
-pygmentsStyle = "monokai"
-pygmentsCodefences = true
 enableRobotsTXT = true
-googleAnalytics = "UA-38494001-1"
+
+[pagination]
+  pagerSize = 20
+
+[markup.highlight]
+  style = "monokai"
+  codeFences = true
 
 [params.info]
   homeTitle = "Zeeshan Qureshi - Things I've Learned"
@@ -14,6 +17,6 @@ googleAnalytics = "UA-38494001-1"
 
 [params.social]
   archive = "/"
-  github = "zqureshi"
-  linkedin = "zeeshanq"
+  github = "https://github.com/zqureshi"
+  linkedin = "https://www.linkedin.com/in/zeeshanq"
   profile = "https://zqureshi.in"

@@ -12,8 +12,6 @@
   {{- print ": " -}}
   {{- $title -}}
   {{- print " " $sep " " $siteTitle -}}
-{{- else if ( or .IsNode ( eq .Section "page" ) ) -}}
-  {{ $title }} {{ $sep }} {{ $siteTitle }}
 {{- else -}}
-    {{ $title }} {{ $sep }} {{ $siteTitle }}
+  {{ $title }} {{ $sep }} {{ $siteTitle }}
 {{- end -}}

@@ -3,3 +3,7 @@
 
 # hugo render
 public/
+.hugo_build.lock
+
+# Wrangler local state
+.wrangler/

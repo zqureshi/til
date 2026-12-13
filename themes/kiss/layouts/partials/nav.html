@@ -6,9 +6,9 @@
       </div>
       <div class="nav-right">
         <nav class="nav-item level is-mobile">
-          {{- range $platform, $username := .Site.Params.social -}}
-          {{- if $username -}}
-          <a class="level-item" aria-label="{{ $platform }}" href='{{ print ( index $.Site.Data.theme.social.base $platform ) $username }}' {{ if not (eq $platform "archive" "profile") }} target='_blank' {{ end }} rel='noopener'>
+          {{- range $platform, $url := .Site.Params.social -}}
+          {{- if $url -}}
+          <a class="level-item" aria-label="{{ $platform }}" href="{{ $url }}" {{ if not (eq $platform "archive" "profile") }} target='_blank' {{ end }} rel='noopener'>
             <span class="icon">
               <i class>
                 {{- partial "svg/icons" $platform -}}
