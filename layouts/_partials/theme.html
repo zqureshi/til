@@ -1,0 +1,25 @@
+  <script>
+    (() => {
+      let override;
+      try { override = localStorage.getItem('zq-theme') } catch {}
+      const hour = new Date().getHours();
+      const initialTheme = hour >= 8 && hour < 20 ? 'light' : 'dark';
+      const paint = () => {
+        const theme = override || initialTheme;
+        document.documentElement.dataset.theme = theme;
+        document.querySelector('[name="theme-color"]').content = theme === 'light' ? '#faf9f6' : '#111c2a';
+        document.querySelector('.mode')?.setAttribute('aria-pressed', String(theme === 'dark'));
+      };
+      paint();
+      addEventListener('DOMContentLoaded', () => {
+        const mode = document.querySelector('.mode');
+        mode.hidden = false;
+        paint();
+        mode.addEventListener('click', () => {
+          override = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+          try { localStorage.setItem('zq-theme', override) } catch {}
+          paint();
+        });
+      });
+    })();
+  </script>

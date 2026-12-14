@@ -1,0 +1,7 @@
+{{ define "main" }}
+  <div class="intro">
+    <a class="back" href="/tags/"><span aria-hidden="true">←</span> All topics</a>
+    <h1><em>{{ .Data.Term }}</em></h1>
+  </div>
+  {{ partial "entries.html" .RegularPages }}
+{{ end }}

@@ -1,0 +1,13 @@
+{{ define "main" }}
+  <div class="intro">
+    <a class="back" href="/"><span aria-hidden="true">←</span> All TILs</a>
+    <h1>{{ if eq .Data.Plural "tags" }}Topics{{ else }}{{ .Title }}{{ end }}</h1>
+  </div>
+  <ul class="directory">
+    {{ range .Data.Terms.Alphabetical }}
+      <li><a href="{{ .Page.RelPermalink }}">{{ .Term }}<span>{{ .Count }} {{ if eq .Count 1 }}TIL{{ else }}TILs{{ end }}</span></a></li>
+    {{ else }}
+      <li><a href="/tags/">Browse by topic <span aria-hidden="true">→</span></a></li>
+    {{ end }}
+  </ul>
+{{ end }}

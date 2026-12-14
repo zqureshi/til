@@ -1,0 +1,6 @@
+{{ define "main" }}
+  <h1 class="visually-hidden">TILs</h1>
+  <img class="engraving panorama" src="/waterfront.webp" width="2172" height="724" fetchpriority="high"
+    alt="An island ferry crosses Toronto Harbour with the CN Tower and SkyDome on the skyline.">
+  {{ partial "entries.html" (where .Site.RegularPages "Params.hidden" "ne" true) }}
+{{ end }}

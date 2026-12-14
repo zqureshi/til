@@ -1,0 +1,21 @@
+{{ define "main" }}
+  <article class="reader">
+    <header class="intro">
+      <a class="back" href="/"><span aria-hidden="true">←</span> All TILs</a>
+      <h1>{{ .Title }}{{ if .Draft }} (draft){{ end }}</h1>
+      <div class="metadata">
+        <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
+        {{ partial "topics.html" . }}
+      </div>
+    </header>
+    <div class="prose">{{ .Content }}</div>
+    <nav class="neighbors" aria-label="Adjacent TILs">
+      {{ with .PrevInSection }}
+        <a href="{{ .RelPermalink }}"><span>← Older</span>{{ .Title }}</a>
+      {{ end }}
+      {{ with .NextInSection }}
+        <a class="newer" href="{{ .RelPermalink }}"><span>Newer →</span>{{ .Title }}</a>
+      {{ end }}
+    </nav>
+  </article>
+{{ end }}

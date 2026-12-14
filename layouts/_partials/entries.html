@@ -1,0 +1,9 @@
+<ul class="entries">
+  {{ range .ByDate.Reverse }}
+    <li class="entry">
+      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time>
+      <a class="entry-title" href="{{ .RelPermalink }}">{{ .Title }}{{ if .Draft }} (draft){{ end }}</a>
+      {{ partial "topics.html" . }}
+    </li>
+  {{ end }}
+</ul>

@@ -1,0 +1,5 @@
+{{- $entries := slice -}}
+{{- range where .Site.RegularPages "Params.hidden" "ne" true -}}
+  {{- $entries = $entries | append (dict "url" .RelPermalink "title" .Title "tags" .Params.tags "text" .Plain "date" (.Date.Format "Jan 2, 2006")) -}}
+{{- end -}}
+{{- $entries | jsonify -}}

@@ -1,22 +1,16 @@
 baseURL = "https://til.zqureshi.in"
 defaultContentLanguage = "en-us"
 title = "Zeeshan Qureshi"
-theme = "kiss"
 enableRobotsTXT = true
 
-[pagination]
-  pagerSize = 20
+[outputs]
+  home = ["html", "rss", "json"]
 
 [markup.highlight]
-  style = "monokai"
-  codeFences = true
+  noClasses = false
 
-[params.info]
-  homeTitle = "Zeeshan Qureshi - Things I've Learned"
-  enableSocial = true
-
-[params.social]
-  archive = "/"
+[params]
+  description = "Things I’ve picked up while building and running software."
+  profile = "https://zqureshi.in/"
   github = "https://github.com/zqureshi"
   linkedin = "https://www.linkedin.com/in/zeeshanq"
-  profile = "https://zqureshi.in"

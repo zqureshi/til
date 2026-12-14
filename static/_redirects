@@ -1,0 +1,4 @@
+/page/1/            /             301
+/tags/page/1/       /tags/        301
+/tags/:tag/page/1/  /tags/:tag/   301
+/categories/page/1/ /categories/  301
